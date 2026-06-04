@@ -6,10 +6,6 @@ spring:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/medicover360}
     username: ${DB_USERNAME:postgres}
     password: ${DB_PASSWORD:postgres}
-
-#    url: ${DB_URL:jdbc:postgresql://medicover360-medicover360.h.aivencloud.com:26843/defaultdb?sslmode=require}
-#    username: ${DB_USERNAME:avnadmin}
-#    password: ${DB_PASSWORD:AVNS_EQ-L37XwRkbNiJRVPIw}
   jpa:
     hibernate:
       ddl-auto: update
