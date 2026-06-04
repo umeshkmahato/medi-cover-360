@@ -1,0 +1,23 @@
+{
+  "name": "medi-cover-360",
+  "version": "1.0.0",
+  "description": "MediCover360 monorepo launcher",
+  "main": "index.js",
+  "scripts": {
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:dev:local": "npm --prefix frontend run dev:local",
+    "frontend:dev:dev": "npm --prefix frontend run dev:dev",
+    "frontend:dev:prod": "npm --prefix frontend run dev:prod",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:build:local": "npm --prefix frontend run build:local",
+    "frontend:build:dev": "npm --prefix frontend run build:dev",
+    "frontend:build:prod": "npm --prefix frontend run build:prod",
+    "backend:test": "cd backend && mvn test",
+    "backend:run": "npm run backend:run:local",
+    "backend:run:local": "cd backend && mvn spring-boot:run -Dspring-boot.run.profiles=local",
+    "backend:run:dev": "cd backend && mvn spring-boot:run -Dspring-boot.run.profiles=dev",
+    "backend:run:prod": "cd backend && mvn spring-boot:run -Dspring-boot.run.profiles=prod",
+    "test": "npm run backend:test"
+  },
+  "private": true
+}

@@ -1,0 +1,19 @@
+services:
+  backend:
+    build:
+      args:
+        SPRING_PROFILE: dev
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
+      DB_URL: ${DB_URL:-jdbc:postgresql://postgres:5432/medicover360_dev}
+      DB_USERNAME: ${DB_USERNAME:-postgres}
+      DB_PASSWORD: ${DB_PASSWORD:-postgres}
+      REDIS_HOST: ${REDIS_HOST:-redis}
+      REDIS_PORT: ${REDIS_PORT:-6379}
+      AWS_REGION: ${AWS_REGION:-us-east-1}
+      S3_BUCKET: ${S3_BUCKET:-medicover360-dev}
+  frontend:
+    build:
+      args:
+        VITE_BUILD_PROFILE: dev
+

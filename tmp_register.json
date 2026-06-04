@@ -1,0 +1,12 @@
+{
+  "companyName": "TestCo",
+  "registrationNumber": "REG-789",
+  "companyEmail": "company3@testco.local",
+  "companyPhone": "+911234567894",
+  "companyAddress": "3 Test Street",
+  "firstName": "Carol",
+  "lastName": "Admin",
+  "email": "carol.admin@testco.local",
+  "password": "Secret123!",
+  "phone": "+911234567895"
+}
